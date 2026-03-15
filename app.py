@@ -8,7 +8,10 @@ from datetime import datetime
 
 # 1. Konfigürasyon ve API Hazırlığı
 load_dotenv()
-client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+
+# Eski hali: client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+# Yeni hali (Buluta uygun):
+client = OpenAI(api_key=st.secrets["OPENAI_API_KEY"])
 
 # Google Sheets Bağlantısı
 conn = st.connection("gsheets", type=GSheetsConnection)
