@@ -114,6 +114,20 @@ if "msg_count" not in st.session_state:
 
 MESSAGE_LIMIT = 5 
 
+# Eğer sohbet geçmişi boşsa (ilk açılış) karşılama mesajı ver
+if not st.session_state.messages:
+    with st.chat_message("assistant"):
+        st.markdown("""
+        Merhaba! Ben Eren Gözen'in yapay zeka asistanıyım. 🚀 
+        
+        Size Eren'in projeleri, Sebit stajı, teknik yetkinlikleri veya kariyer hedefleri hakkında bilgi verebilirim. 
+        
+        **Örnek olarak şunları sorabilirsiniz:**
+        - Eren hangi programlama dillerini biliyor?
+        - Sebit'teki stajında neler yaptı?
+        - Bilkent CTIS'te hangi projeleri geliştirdi?
+        """)
+
 # Eski mesajları göster
 for message in st.session_state.messages:
     with st.chat_message(message["role"]):
