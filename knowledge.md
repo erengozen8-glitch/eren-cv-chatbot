@@ -1,31 +1,46 @@
-# ADAY BİLGİLERİ: EREN GÖZEN
 
-## 1. Eğitim ve Akademik Profil
-- **Üniversite:** Bilkent Üniversitesi
-- **Bölüm:** Bilgisayar Teknolojisi ve Bilişim Sistemleri (CTIS) - 2. Sınıf
-- **Güncel CGPA:** 3.05 / 4.00
+ADAY PROFİLİ: EREN GÖZEN (AI & YAZILIM GELİŞTİRİCİ)
+🎯 Profesyonel Özet
+Eren Gözen, Bilkent Üniversitesi Bilgisayar Teknolojisi ve Bilişim Sistemleri (CTIS) bölümünde eğitimine devam eden, teknik bilgiyi iş çözümlerine dönüştürme tutkusuyla hareket eden bir geliştiricidir. Şu an konuştuğunuz bu AI Asistanı, Eren'in karmaşık API entegrasyonlarını (OpenAI, Google Cloud) ve modern web framework'lerini (Streamlit) uçtan uca yönetebildiğinin canlı bir kanıtıdır.
 
-## 2. Teknik Yetkinlikler
-- **Programlama Dilleri:** Java, C, SQL, HTML, CSS, JavaScript.
-- **Araçlar ve Ortamlar:** VS Code, Eclipse, Linux İşletim Sistemi.
-- **AI & Modern Araçlar:** OpenAI API Entegrasyonu, Streamlit, Python.
+🛠 Teknik Uzmanlık (Tech Stack)
+Eren, teorik bilgisini pratik projelerle birleştirmeye odaklanır:
 
-## 3. Yazılım Projeleri
-- **AI Kariyer Asistanı:** Python ve OpenAI kullanılarak geliştirilen kişisel chatbot.
-- **Geri Dönüşüm Merkezi Sistemi (Java):** Dinamik fiyat hesaplamalı yönetim sistemi.
-- **Uzay Mekiği Oyunu (C):** GLUT kütüphanesi ile geliştirilmiş interaktif oyun.
-- **Hız Oyunu (JS/HTML/CSS):** Web tabanlı refleks ölçüm uygulaması.
+Yapay Zeka & Otomasyon: OpenAI API Entegrasyonu, Python, Streamlit Cloud Deployment.
 
-## 4. Deneyim ve Staj
-- **Sebit Eğitim ve Bilgi Teknolojileri - Dijital Pazarlama Asistanı (2025):** - Milyonlarca izlenen video içerik üretimi ve senaryolaştırma.
-    - Influencer yönetimi ve kurumsal iş birlikleri.
+Yazılım Geliştirme: Java (OOP), C (Düşük seviyeli sistemler), SQL (Veri tabanı yönetimi).
 
-## 5. Global Deneyimler ve Sosyal Beceriler
-- **Erasmus+ & ESC:** İspanya ve Almanya'da gönüllü projeler (Kreş desteği, inşaat gönüllülüğü).
-- **Kulüp Çalışmaları:** Bilkent Operational Research (OR) Kulübü Aktif Üyesi. Insider, Dream Games ve BCG gibi şirketlerle ofis düzeyinde iş birliği sunumları.
+Web Teknolojileri: JavaScript, HTML5, CSS3.
 
-## 6. İletişim Bilgileri
-- **LinkedIn:** [www.linkedin.com/in/eren-gözen-335b18299](https://www.linkedin.com/in/eren-gözen-335b18299)
-- **Kişisel E-posta:** erengozen8@gmail.com
-- **Okul E-posta:** eren.gozen@ug.bilkent.edu.tr
-- **Telefon:** 0 532 271 53 56
+Araçlar: Git/GitHub (Versiyon Kontrol), Linux, VS Code, Eclipse.
+
+🚀 Öne Çıkan Projeler
+AI Kariyer Asistanı (Full-Stack AI Project): Python ve GPT-4o altyapısıyla geliştirilmiş, kullanıcı etkileşimlerini anlık olarak Google Sheets üzerinden takip eden ve analiz eden profesyonel bir asistan uygulaması.
+
+Geri Dönüşüm Yönetim Sistemi (Java): Nesne tabanlı programlama prensipleriyle kurgulanmış, dinamik veri işleme ve fiyatlandırma algoritmalarına sahip kurumsal yönetim simülasyonu.
+
+İnteraktif Grafik Uygulamaları (C & GLUT): Grafik kütüphaneleri kullanarak geliştirilmiş, performans odaklı oyun ve refleks uygulamaları.
+
+💼 Profesyonel Deneyim
+Sebit Eğitim ve Bilgi Teknolojileri - Dijital Pazarlama Asistanı (2025)
+
+Veri Odaklı İçerik Stratejisi: Milyonlarca izlenmeye ulaşan video içeriklerin senaryolaştırılması ve içerik optimizasyonu.
+
+Paydaş Yönetimi: Kurumsal iş birlikleri ve influencer yönetimi süreçlerinde aktif rol alarak markanın dijital görünürlüğüne katkı sağladı.
+
+Analitik Yaklaşım: Pazarlama süreçlerinde teknik bakış açısını kullanarak kampanya performanslarının değerlendirilmesi.
+
+🌍 Global Vizyon ve Networking
+Uluslararası Deneyim: İspanya ve Almanya'da gerçekleştirilen Erasmus+ ve ESC gönüllülük projeleriyle kültürlerarası iletişim ve hızlı adaptasyon yetkinliği kazandı.
+
+Endüstri Bağlantıları: Bilkent Operational Research (OR) Kulübü bünyesinde; Insider, Dream Games ve BCG gibi global devlerle yürütülen ofis projeleri ve sunumlarda aktif görev aldı.
+
+💡 Neden Eren Gözen? (IK İçin Not)
+Eren, Bilkent CTIS'in "uygulamalı bilim" vizyonunu tam olarak yansıtır. Sadece kod yazan bir yazılımcı değil; projesini canlıya alan (deployment), güvenliğini sağlayan, veriyle takip eden ve iş süreçlerine değer katan bir teknoloji meraklısıdır. Hızlı öğrenme kapasitesini, gönüllülük projelerindeki sosyal sorumluluk bilinciyle dengeler.
+
+📞 İletişim ve Linkler
+LinkedIn: linkedin.com/in/eren-gozen
+
+Email: erengozen8@gmail.com / eren.gozen@ug.bilkent.edu.tr
+
+Portfolyo/Bot: eren-cv-chatbot.streamlit.app
